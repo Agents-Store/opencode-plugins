@@ -1,0 +1,13 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "postiz": {
+      "type": "remote",
+      "url": "{env:POSTIZ_URL}/api/mcp",
+      "headers": {
+        "Authorization": "Bearer {env:POSTIZ_API_KEY}"
+      },
+      "enabled": true
+    }
+  }
+}
